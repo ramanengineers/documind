@@ -1,0 +1,7 @@
+Artificial Intelligence is transforming the world.
+
+Python is a powerful programming language.
+It is widely used in data science and machine learning.
+
+Document analysis helps us extract useful information
+from large amounts of text.
