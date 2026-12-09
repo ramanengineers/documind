@@ -32,7 +32,7 @@ The application first calculates how often meaningful words appear in the docume
 
 **Error Handling**
 
-I also added handling for common file-related problems, such as an incorrect file path, missing files, permission issues, directories, and invalid text encoding. The application displays an appropriate message instead of unexpectedly crashing.
+I also added handling for common file-related problems, such as an incorrect file path, missing files, permission issues, and attempts to open directories. The application displays an appropriate message instead of unexpectedly crashing.
 
 ## Project Files
 
@@ -51,7 +51,7 @@ I decided to keep the application command-line based so I could focus on the act
 
 I also separated the functionality into smaller functions instead of putting everything inside one large block of code. This made the application easier to test, understand, and maintain.
 
-For testing, I used pytest. The test suite covers normal scenarios as well as cases such as empty input, duplicate sentences, invalid summary limits, and file-reading errors.
+For testing, I used pytest. The test suite covers normal scenarios as well as edge cases such as empty input, duplicate sentences, and file-reading errors.
 
 ## How to Run It
 
@@ -59,6 +59,11 @@ Clone the repository:
 
 ```bash
 git clone https://github.com/ramanengineers/documind.git
+```
+
+Switch to directory:
+
+```bash
 cd documind
 ```
 
@@ -79,7 +84,7 @@ When prompted, enter the document path:
 ```text
 documents/sample.txt
 or
-documents/sample.txt to try changing file and to test edge cases.
+documents/sample2.txt
 ```
 
 To run the tests:
@@ -97,5 +102,4 @@ There are several things I'd like to explore next, including PDF support, analyz
 I see DocuMind as a starting point that I can continue improving as I learn more about Python and Applied AI.
 
 ## Author
-
 Ramandeep Kaur
