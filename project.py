@@ -138,13 +138,13 @@ def file_summary(content, sentence_count = 2):
 def display_summary(content):
     summary =  file_summary(content)
     if summary:
-        print(summary)
+        print(" ".join(summary))
     else:
         print("No summary available")
 
 
 def choose_an_option():
-    print("Here's available functions:")
+    print("\nHere's available functions:")
     print("1 -> Display Analysis")
     print("2 -> Search File")
     print("3 -> Get Summary")
