@@ -1,7 +1,8 @@
 Artificial Intelligence is transforming the world.
 
-Python is a powerful programming language.
-It is widely used in data science and machine learning.
 
-Document analysis helps us extract useful information
-from large amounts of text.
+Python is a powerful programming language. Python is widely used in data science and machine learning. Python is also popular for artificial intelligence.
+
+Machine learning is a powerful branch of artificial intelligence. Python helps developers build machine learning applications.
+
+Document analysis helps us extract useful information from large amounts of text. Document analysis using Python can process large documents.
