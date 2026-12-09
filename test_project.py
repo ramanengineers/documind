@@ -1,6 +1,6 @@
 import pytest
 
-from docu_mind import (
+from project import (
     load_file,
     count_words,
     count_sentences,

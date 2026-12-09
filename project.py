@@ -103,7 +103,7 @@ def display(content):
     print("Total words: ",count_words(content))
     print("Total Sentences: ",count_sentences(content))
     print("Total Paragraphs: ",count_paragraphs(content))
-    print("Top 5 keywords ", word_frequency_count(content) )
+    print("Top 5 keywords ")
     for word, frequency in top_keywords(content):
         print(f"{word} : {frequency}")
         
