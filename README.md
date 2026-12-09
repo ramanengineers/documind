@@ -71,13 +71,15 @@ pip install -r requirements.txt
 Start the application:
 
 ```bash
-python project.py
+python doc_mind.py
 ```
 
 When prompted, enter the document path:
 
 ```text
 documents/sample.txt
+or
+documents/sample.txt to try changing file and to test edge cases.
 ```
 
 To run the tests:
@@ -96,4 +98,4 @@ I see DocuMind as a starting point that I can continue improving as I learn more
 
 ## Author
 
-Raman
+Ramandeep Kaur
