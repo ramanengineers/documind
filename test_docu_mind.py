@@ -1,6 +1,6 @@
 import pytest
 
-from doc_mind import (
+from docu_mind import (
     load_file,
     count_words,
     count_sentences,
