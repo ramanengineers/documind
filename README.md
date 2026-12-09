@@ -36,8 +36,8 @@ I also added handling for common file-related problems, such as an incorrect fil
 
 ## Project Files
 
-- `docu_mind.py` – Contains the main application and all the functions used for document loading, analysis, searching, summarization, and menu handling.
-- `test_docu_mind.py` – Contains automated tests to check that the different functions work as expected, including some edge cases.
+- `project.py` – Contains the main application and all the functions used for document loading, analysis, searching, summarization, and menu handling.
+- `test_project.py` – Contains automated tests to check that the different functions work as expected, including some edge cases.
 - `documents/sample.txt` – A sample document to try out the application.
 - `documents/sample2.txt` – Another sample document to try out the application.
 - `requirements.txt` – Lists the dependency needed to run the tests.
@@ -76,7 +76,7 @@ pip install -r requirements.txt
 Start the application:
 
 ```bash
-python docu_mind.py
+python project.py
 ```
 
 When prompted, enter the document path:
