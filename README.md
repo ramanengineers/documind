@@ -36,9 +36,10 @@ I also added handling for common file-related problems, such as an incorrect fil
 
 ## Project Files
 
-- `project.py` – Contains the main application and all the functions used for document loading, analysis, searching, summarization, and menu handling.
-- `test_project.py` – Contains automated tests to check that the different functions work as expected, including some edge cases.
+- `doc_mind.py` – Contains the main application and all the functions used for document loading, analysis, searching, summarization, and menu handling.
+- `test_doc_mind.py` – Contains automated tests to check that the different functions work as expected, including some edge cases.
 - `documents/sample.txt` – A sample document to try out the application.
+- `documents/sample2.txt` – Another sample document to try out the application.
 - `requirements.txt` – Lists the dependency needed to run the tests.
 - `.gitignore` – Keeps unnecessary files, such as Python cache and virtual environment folders, out of Git.
 
