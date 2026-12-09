@@ -6,7 +6,7 @@
 
 DocuMind is a Python command-line application I built as my CS50P final project. The idea behind it was to create something practical where I could apply what I learned throughout the course.
 
-When working with a text document, sometimes you just want to get a quick idea of what's inside without reading the entire thing. DocuMind helps with that by showing basic document statistics, finding frequently used words, searching for specific content, and generating a short summary.
+When working with a text document, sometimes you just want to get a quick idea of what's inside without reading the entire thing. DocuMind helps with that by showing basic document statistics, finding frequently used words, searching for specific content, and generating a short summary. I haven't used any AI service, so DocuMind runs offline and its output is predictable and easy to test. I used regular expressions for sentence splitting; they are simple but can misread abbreviations.
 
 The application has a simple menu that lets users choose what they want to do. They can load a document, analyze it, search through it, view a summary, or load another document.
 
